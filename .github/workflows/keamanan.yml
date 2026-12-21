@@ -154,7 +154,7 @@ jobs:
       # kerentanan setingkat apa pun dan tidak punya opsi ambang. Yang
       # memutuskan adalah langkah gerbang di bawah; kalau scanner-nya gagal
       # jalan, osv.sarif tidak ada dan gerbangnya ikut merah.
-      - uses: google/osv-scanner-action/osv-scanner-action@b1d267aea5211fa648d9d442fa64b90dbdcbdd36 # v2.7.0
+      - uses: google/osv-scanner-action/osv-scanner-action@a2b667c3c1f146327c5e3ec33cc24173895ae77e # v2.8.0
         continue-on-error: true
         with:
           scan-args: |-
